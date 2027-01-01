@@ -1,0 +1,2 @@
+# kopiogud
+Halaman link KOPIOGUD
