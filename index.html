@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
-<title>KOPIOGUD</title>
-<meta name="claude:search" content="Halaman link KOPIOGUD untuk bio Instagram. Pengunjung memilih outlet lalu memesan lewat GoFood, GrabFood, WhatsApp, atau membuka lokasi. Ada menu, pesanan banyak, penukaran kartu, dan saran. Tampilan tosca dan krem dengan maskot gelas kopi. Nama lain: link in bio, pengganti Linktree.">
+<title>Web resmi KOPIOGUD</title>
+<meta name="claude:search" content="Web resmi KOPIOGUD. Pengunjung memilih outlet lalu memesan lewat GoFood, GrabFood, WhatsApp, atau membuka lokasi. Ada foto bakmi, kopi, non kopi, dan camilan, menu, pesanan banyak, penukaran kartu, dan saran. Tampilan tosca dan krem dengan maskot gelas kopi. Nama lain: link in bio, pengganti Linktree.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Coffee and Noodles. Pilih outlet KOPIOGUD terdekat, lalu pesan.">
+<meta property="og:title" content="Web resmi KOPIOGUD"><meta property="og:image" content="https://ogudindo-tech.github.io/kopiogud/bakmi-utama.jpg"><meta name="description" content="Web resmi KOPIOGUD. Coffee and Noodles. Pilih outlet KOPIOGUD terdekat, lalu pesan.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
 <style>
 :root{--t:#00677a;--td:#014552;--k:#f5ecdb;--p:#fffaf0;--i:#14292e;--s:#37b1d1;--o:#f2a33a}
@@ -46,13 +46,29 @@ header p{margin:12px 0 30px;max-width:24em;color:#dff3f6}
 <div class="card" aria-live="polite"><h3 id="nm"></h3><p id="al"></p><div class="go" id="go"></div></div></section>
 
 <style>
+.utama{position:relative;background:#3a1d0c;color:#fff}
+.utama img{width:100%;height:clamp(250px,44vw,520px);object-fit:cover}
+.utama div{position:absolute;inset:auto 0 0;padding-block:90px 24px;background:linear-gradient(transparent,#1d0d04e0)}
+.utama h2{font-size:clamp(32px,6vw,54px)}.utama p{margin-top:6px}
+.prod{padding-block:34px 44px}.prod h2+p{margin-top:8px;color:#48616a}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;margin-top:20px}
+.grid img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:18px;background:#e6dcc7}
+.grid h3{font-size:18px;line-height:1.2;margin:10px 0 3px}.grid p{font-size:15px;line-height:1.4;color:#48616a}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px}.grid.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.grid h3{font-size:20px}}
+.kopi{background:var(--t);color:var(--p)}.kopi .grid p,.kopi h2+p{color:#d3eaee}
+.lain{background:var(--p)}
 .menu{background:var(--s);color:#06303a}.menu .w{padding-block:44px;display:grid;gap:22px}
-.menu img{width:100%;height:230px;object-fit:cover;border-radius:24px}
+.menu .foto{width:100%;height:230px;object-fit:cover;border-radius:24px}
 .menu p{margin:10px 0 20px;max-width:32em}
 .btn{display:inline-flex;align-items:center;min-height:54px;padding:8px 26px;border-radius:16px;background:var(--td);color:#fff;text-decoration:none;font-weight:600;font-size:18px}
-@media(min-width:760px){.menu .w{grid-template-columns:1fr 1fr;align-items:center;gap:36px}.menu img{height:330px}}
+@media(min-width:760px){.menu .w{grid-template-columns:1fr 1fr;align-items:center;gap:36px}.menu .foto{height:330px}}
 </style>
-<section class="menu"><div class="w"><img src="outlet-taman.jpg" alt="Halaman salah satu outlet KOPIOGUD dengan pohon rindang dan kursi putih"><div><h2>Lihat menu dulu</h2><p>Kopi, non kopi, bakmi, dan camilan.</p><a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1TdXUumLyoJTFLL1_rnZ1B9QERbap2D27/view">Buka menu</a></div></div></section>
+<section class="utama" id="bakmi"><img src="bakmi-utama.jpg" alt="Bakmi Komplit Yamin dengan ayam, pangsit, telur, pakcoy, dan kerupuk" loading="lazy"><div><div class="w" style="position:static;background:none;padding-block:0"><h2>Bakmi KOPIOGUD</h2><p>Di foto: Bakmi Komplit Yamin</p></div></div></section>
+<section class="w prod"><h2>Pilih bakmimu</h2><p>Original gurih, yamin manis gurih. Pilihan menu bisa berbeda di tiap outlet.</p><div class="grid g4" id="g-bakmi"></div></section>
+<section class="kopi"><div class="w prod"><h2>Kopi</h2><p>Ditemani bakmi atau diminum sendiri.</p><div class="grid g4" id="g-kopi"></div></div></section>
+<section class="w prod"><h2>Non kopi</h2><div class="grid g4" id="g-non"></div></section>
+<section class="lain"><div class="w prod"><h2>Makanan lain dan camilan</h2><div class="grid" id="g-camilan"></div></div></section>
+<section class="menu"><div class="w"><img class="foto" loading="lazy" src="outlet-taman.jpg" alt="Halaman salah satu outlet KOPIOGUD dengan pohon rindang dan kursi putih"><div><h2>Menu dan harga lengkap</h2><p>Masih banyak pilihan lain. Cek semuanya di sini.</p><a class="btn" target="_blank" rel="noopener" data-t="Menu" href="https://drive.google.com/file/d/1TdXUumLyoJTFLL1_rnZ1B9QERbap2D27/view">Buka menu</a></div></div></section>
 
 <style>
 .more .w{padding-block:48px}.list{list-style:none;margin:18px 0 0;padding:0;border-top:2px solid var(--t)}
@@ -67,7 +83,7 @@ footer{background:var(--td);color:var(--p)}footer .w{padding-block:36px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:14px}footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 footer p{font-size:15px;color:#c9e3e8}
 </style>
-<footer><div class="w"><nav aria-label="Sosial media"><a target="_blank" rel="noopener" href="https://instagram.com/kopiogud">Instagram</a><a target="_blank" rel="noopener" href="https://www.tiktok.com/@kopi_ogud">TikTok</a><a target="_blank" rel="noopener" href="https://www.threads.net/@kopiogud">Threads</a><a href="mailto:ogud.indo@gmail.com">ogud.indo@gmail.com</a></nav><p>KOPIOGUD. Grow Simple, Real Impact.</p></div></footer>
+<footer><div class="w"><nav aria-label="Sosial media"><a target="_blank" rel="noopener" data-t="Instagram" href="https://instagram.com/kopiogud">Instagram</a><a target="_blank" rel="noopener" data-t="TikTok" href="https://www.tiktok.com/@kopi_ogud">TikTok</a><a target="_blank" rel="noopener" data-t="Threads" href="https://www.threads.net/@kopiogud">Threads</a><a href="mailto:ogud.indo@gmail.com">ogud.indo@gmail.com</a></nav><p>Web resmi KOPIOGUD. Grow Simple, Real Impact.</p></div></footer>
 
 <script>{
 const G='https://gofood.link/a/',R='https://app.grab.com/s/',M='https://maps.app.goo.gl/';
@@ -85,17 +101,32 @@ const L=[
 ['Pesanan banyak dan catering','Rapat, acara, atau kantor. Tanya lewat WhatsApp 0877-6916-6954',wa('Halo KOPIOGUD, saya mau tanya pesanan banyak / catering.')],
 ['Tukar Kartu Mahasiswa','Isi form penukaran','https://forms.gle/aYkNAi8KiuXY3HKQA'],
 ['Saran atau kritik','Isi form singkat','https://forms.gle/hnqqEZoyC8XjomPm6']];
+const P={
+bakmi:[['bakmi-komplit-original','Bakmi Komplit','Ayam, pangsit, telur, pakcoy, dan kerupuk. Original atau yamin.'],['bakmi-spesial-yamin','Bakmi Spesial','Ayam dan pangsit. Original atau yamin.'],['bakmi-ayam-yamin','Bakmi Ayam Yamin','Bumbu kecap, manis gurih.'],['bakmi-ayam-original','Bakmi Ayam Original','Gurih, tanpa kecap manis.']],
+kopi:[['kopi-susu-sederhana','Kopi Susu Sederhana','Kopi susu gula aren khas KOPIOGUD.'],['kopi-susu-manis-lembut','Kopi Susu Manis Lembut','Kopi susu gula aren dengan sea salt foam.'],['montblanc','Montblanc','Kopi hitam dingin dengan krim tebal.'],['americano','Americano','Espresso dan air, tanpa gula.']],
+non:[['matcha-manis-lembut','Matcha Manis Lembut','Matcha, susu oat, dan sea salt foam.'],['strawberry-matcha','Strawberry Matcha','Matcha bertemu stroberi.'],['sea-salt-chocolate','Sea Salt Chocolate','Cokelat susu dengan sea salt foam.'],['thai-tea','Thai Tea','Teh Thailand yang creamy.']],
+camilan:[['ayam-goreng-sambal-kacang','Ayam Goreng Sambal Kacang','Nasi, ayam goreng, sambal kacang, dan mentimun.'],['roti-telur-mayo','Roti Bakar Telur Mayo','Gurih dan creamy.'],['roti-kaya','Roti Bakar Kaya','Manis dengan selai kaya.'],['french-fries','French Fries','Renyah, dengan saus sambal.'],['cireng','Cireng','Renyah di luar, kenyal di dalam.'],['pisang-goreng','Pisang Goreng','Hangat, dengan sambal.']]};
 const $=i=>document.getElementById(i);
 const ext='target="_blank" rel="noopener"';
 $('pick').innerHTML=O.map(o=>`<button type="button" data-o="${o[0]}">${o[1]}</button>`).join('');
-$('list').innerHTML=L.map(l=>`<li><a ${ext} href="${l[2]}"><b>${l[0]}</b><span>${l[1]}</span><i></i></a></li>`).join('');
+$('list').innerHTML=L.map(l=>`<li><a ${ext} data-t="${l[0]}" href="${l[2]}"><b>${l[0]}</b><span>${l[1]}</span><i></i></a></li>`).join('');
+for(const k in P)$('g-'+k).innerHTML=P[k].map(p=>`<article><img loading="lazy" width="600" height="600" src="${p[0]}.jpg" alt="${p[1]}"><h3>${p[1]}</h3><p>${p[2]}</p></article>`).join('');
+let kini='';
 const show=k=>{const o=O.find(x=>x[0]===k)||O[0];
 document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.o===o[0]));
-$('nm').textContent='KOPIOGUD '+o[1];$('al').textContent=o[2];
-$('go').innerHTML=`<a class="gf" ${ext} href="${G+o[3]}">Pesan di GoFood</a><a class="gr" ${ext} href="${R+o[4]}">Pesan di GrabFood</a><a ${ext} href="${wa('Halo KOPIOGUD, saya mau pesan dari outlet '+o[1]+'.')}">Pesan lewat WhatsApp</a><a class="mp" ${ext} href="${M+o[5]}">Lihat lokasi</a>`;
+kini=o[1];$('nm').textContent='KOPIOGUD '+o[1];$('al').textContent=o[2];
+$('go').innerHTML=`<a class="gf" data-t="GoFood" ${ext} href="${G+o[3]}">Pesan di GoFood</a><a class="gr" data-t="GrabFood" ${ext} href="${R+o[4]}">Pesan di GrabFood</a><a data-t="WhatsApp" ${ext} href="${wa('Halo KOPIOGUD, saya mau pesan dari outlet '+o[1]+'.')}">Pesan lewat WhatsApp</a><a class="mp" data-t="Lokasi" ${ext} href="${M+o[5]}">Lihat lokasi</a>`;
 try{localStorage.ogud=o[0]}catch(e){}};
 $('pick').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.o)};
 let s;try{s=localStorage.ogud}catch(e){}
 const h=()=>location.hash.slice(1);show(O.some(o=>o[0]===h())?h():s);
+// Penghitung klik: hanya nama tombol, outlet, dan asal. Tanpa data pribadi.
+const hitung=(t,o)=>{if(location.hostname!=='ogudindo-tech.github.io'||/[?&]uji/.test(location.search))return;
+const r=document.referrer,u=navigator.userAgent;const q=new URLSearchParams(location.search).get('dari');
+const asal=q?q.slice(0,30):/Instagram/i.test(u)||/instagram/.test(r)?'Instagram':/tiktok|musical/i.test(u+r)?'TikTok':/threads|Barcelona/i.test(u+r)?'Threads':/linktr/.test(r)?'Linktree':/google/.test(r)?'Google':r?'Web lain':'Langsung';
+const d=new URLSearchParams({'entry.577900110':t,'entry.1826566276':o||'','entry.243593256':asal});
+try{fetch('https://docs.google.com/forms/d/e/1FAIpQLSd0vDxHYGfFZa6ByuJ9DWRZ8RHjU0K-kxq3YoD7OCuL6A362w/formResponse',{method:'POST',mode:'no-cors',keepalive:true,body:d}).catch(()=>{})}catch(e){}};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-t]');if(a)hitung(a.dataset.t,a.closest('#go')?kini:'')});
+hitung('Buka web',O.some(o=>o[0]===h())?kini:'');
 addEventListener('hashchange',()=>O.some(o=>o[0]===h())&&show(h()));
 }</script></body></html>
